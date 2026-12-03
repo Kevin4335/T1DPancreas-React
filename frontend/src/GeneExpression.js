@@ -241,7 +241,7 @@ function GeneExpression() {
               animationDelay: '100ms',
             }}
           >
-            Query any of the 1,000 measured genes across all 20 donors, cell types, and disease stages.
+            Query any of the 6,175 measured genes across all 12 donors, cell types, and the CTRL and T1D groups.
           </Typography>
         </Box>
 

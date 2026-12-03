@@ -2,7 +2,7 @@ import { createTheme } from '@mui/material/styles';
 
 /**
  * Theme aligned with the T1D Spatial Atlas landing design:
- * light surface, navy text, blue accent, stage colors (green/amber/orange/red).
+ * light surface, navy text, blue accent, group colors (blue for CTRL, red for T1D).
  * Typography: Source Serif 4 (headings), Inter (body), JetBrains Mono (labels).
  */
 const theme = createTheme({
@@ -39,12 +39,10 @@ const theme = createTheme({
       light: '#eff4ff',
       border: '#bfcffe',
     },
-    // Disease stage colors
+    // Group colors (CTRL vs. T1D)
     stage: {
-      control: { main: '#059669', light: '#ecfdf5' },
-      ab1:    { main: '#d97706', light: '#fffbeb' },
-      ab2:    { main: '#ea580c', light: '#fff7ed' },
-      t1d:    { main: '#dc2626', light: '#fef2f2' },
+      control: { main: '#3498db', light: '#ebf5fc' },
+      t1d:    { main: '#e74c3c', light: '#fdeeed' },
     },
     // Legacy names for compatibility
     SiteMainColor: {

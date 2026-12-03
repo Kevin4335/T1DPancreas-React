@@ -22,29 +22,29 @@ const slideUpIn = keyframes`
 
 const STATS = [
   { label: 'Total Subjects', hint: '2 groups · 6 each', value: '12' },
-  { label: 'Cells Profiled', hint: 'single-cell resolution', value: '1.14M' },
-  { label: 'Fields of View', hint: 'mapped spatial FOV entries', value: '318' },
+  { label: 'Cells Profiled', hint: 'post-QC · 831,157 annotated', value: '848,262' },
+  { label: 'Fields of View', hint: 'mapped spatial FOV entries', value: '180' },
   { label: 'Genes Measured', hint: 'available in current RDS', value: '6,175' },
 ];
 
 const STAGES = [
   {
     id: 'ctrl',
-    index: 'STAGE 01',
+    index: 'GROUP 01',
     title: 'Control',
     desc: 'Reference donors with non-diabetic pancreatic tissue profiles.',
     subjects: '6 subjects',
-    borderColor: '#059669',
-    pillBg: '#ecfdf5',
+    borderColor: '#3498db',
+    pillBg: '#ebf5fc',
   },
   {
     id: 't1d',
-    index: 'STAGE 02',
+    index: 'GROUP 02',
     title: 'Clinical T1D',
     desc: 'Established clinical type 1 diabetes diagnosis.',
     subjects: '6 subjects',
-    borderColor: '#dc2626',
-    pillBg: '#fef2f2',
+    borderColor: '#e74c3c',
+    pillBg: '#fdeeed',
   },
 ];
 
@@ -52,12 +52,12 @@ const FEATURES = [
   {
     icon: '🧬',
     title: 'Spatial Gene Expression',
-    desc: 'Visualize 6,175 measured genes with spatial context across 318 mapped FOV entries from pancreatic tissue sections.',
+    desc: 'Visualize 6,175 measured genes with spatial context across 180 mapped FOV entries from pancreatic tissue sections.',
   },
   {
     icon: '🤖',
     title: 'AI-Powered Analysis',
-    desc: 'Chat with AI to explore cell-type-specific expression changes and cross-stage differential analysis.',
+    desc: 'Chat with AI to explore cell-type-specific expression changes and cross-group differential analysis.',
   },
   {
     icon: '🔬',
@@ -150,7 +150,7 @@ function Home() {
               animationDelay: '100ms',
             }}
           >
-            An AI-powered platform for analyzing CosMX (NanoString) spatial transcriptomics data from human pancreatic tissues. Current release includes CTRL and T1D cohorts across 12 donors with 6,175 measured genes.
+            An AI-powered platform for analyzing CosMx spatial transcriptomics data from human pancreatic tissues. Current release includes CTRL and T1D cohorts across 12 donors with 6,175 measured genes.
           </Typography>
           <Box sx={{ display: 'flex', gap: 1.5, flexWrap: 'wrap' }}>
             <Button
@@ -255,7 +255,7 @@ function Home() {
                 fontWeight: 500,
               }}
             >
-              CosMX · v1.0
+              CosMx · v1.0
             </Box>
           </Box>
           <Box sx={{ py: 1 }}>
@@ -301,7 +301,7 @@ function Home() {
         </Card>
       </Box>
 
-      {/* Disease stages */}
+      {/* Study groups */}
       <Box sx={{ pb: 9 }}>
         <Box sx={{ display: 'flex', alignItems: 'center', gap: 2, mb: 3.5, width: '100%' }}>
           <Typography
@@ -315,7 +315,7 @@ function Home() {
               flexShrink: 0,
             }}
           >
-            Disease Progression
+            Study Groups
           </Typography>
           <Box sx={{ flex: 1, height: '1px', minWidth: 0, bgcolor: 'divider' }} />
         </Box>
@@ -521,7 +521,7 @@ function Home() {
               lineHeight: 1.5,
             }}
           >
-            T1D Spatial Atlas · CosMX (NanoString) · Human Pancreatic Tissue · 12 Donors · 1,139,248 Cells · 318 FOV Entries · 6,175 Genes
+            T1D Spatial Atlas · CosMx · Human Pancreatic Tissue · 12 Donors · 848,262 Cells · 180 FOV Entries · 6,175 Genes
           </Typography>
         </Box>
       </Box>

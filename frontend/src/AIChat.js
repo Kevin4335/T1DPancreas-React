@@ -102,7 +102,7 @@ function AssistantMarkdown({ content }) {
 
 const EXAMPLE_PROMPTS = [
   'Show me the gene expression for AATK in Beta cells.',
-  'What is the figure for FOV 1 of Donor HPAP-129?',
+  'What is the figure for FOV 1 of donor ICRH069?',
   'What functions and features do you have at your disposal?',
 ];
 
